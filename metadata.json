@@ -1,0 +1,6 @@
+{
+  "name": "FREEDOX — Free the Spider",
+  "description": "Interactive 2D educational maze game demonstrating Stack, Depth-First Search (DFS), and Backtracking as you guide a trapped spider from Entrance A to Freedom Exit B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
